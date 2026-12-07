@@ -7,7 +7,7 @@
     "x-document-meta-data": {
       "copyright": "© 2025 Woosmap"
     },
-    "version": "1.46.4",
+    "version": "1.46.5",
     "contact": {
       "name": "Woosmap API"
     }
@@ -19251,12 +19251,11 @@
             "type": "string",
             "enum": [
               "OK",
-              "NOT_FOUND",
               "ZERO_RESULTS",
               "ERROR"
             ],
             "title": "Status",
-            "description": "The status of each element.\n* `OK` The response contains a valid result.\n* `NOT_FOUND` The origin and/or destination of this pairing could not be matched to the network.\n* `ZERO_RESULTS` No route could be found between the origin and destination."
+            "description": "The status of each element.\n* `OK` The response contains a valid result.\n* `ZERO_RESULTS` No route could be found between the origin and destination."
           }
         },
         "type": "object",
@@ -19287,12 +19286,11 @@
             "type": "string",
             "enum": [
               "OK",
-              "NOT_FOUND",
               "ZERO_RESULTS",
               "ERROR"
             ],
             "title": "Status",
-            "description": "The status of each element.\n* `OK` The response contains a valid result.\n* `NOT_FOUND` The origin and/or destination of this pairing could not be matched to the network.\n* `ZERO_RESULTS` No route could be found between the origin and destination."
+            "description": "The status of each element.\n* `OK` The response contains a valid result.\n* `ZERO_RESULTS` No route could be found between the origin and destination."
           },
           "distance": {
             "$ref": "#/components/schemas/Distance_MatrixDistanceDuration",
@@ -19312,12 +19310,11 @@
             "type": "string",
             "enum": [
               "OK",
-              "NOT_FOUND",
               "ZERO_RESULTS",
               "ERROR"
             ],
             "title": "Status",
-            "description": "The status of each element.\n* `OK` The response contains a valid result.\n* `NOT_FOUND` The origin and/or destination of this pairing could not be matched to the network.\n* `ZERO_RESULTS` No route could be found between the origin and destination."
+            "description": "The status of each element.\n* `OK` The response contains a valid result.\n* `ZERO_RESULTS` No route could be found between the origin and destination."
           },
           "distance": {
             "$ref": "#/components/schemas/Distance_MatrixDistanceDuration",
@@ -19342,12 +19339,11 @@
             "type": "string",
             "enum": [
               "OK",
-              "NOT_FOUND",
               "ZERO_RESULTS",
               "ERROR"
             ],
             "title": "Status",
-            "description": "The status of each element.\n* `OK` The response contains a valid result.\n* `NOT_FOUND` The origin and/or destination of this pairing could not be matched to the network.\n* `ZERO_RESULTS` No route could be found between the origin and destination."
+            "description": "The status of each element.\n* `OK` The response contains a valid result.\n* `ZERO_RESULTS` No route could be found between the origin and destination."
           },
           "duration": {
             "$ref": "#/components/schemas/Distance_MatrixDistanceDuration",
@@ -19520,15 +19516,15 @@
               },
               {
                 "$ref": "#/components/schemas/Distance_IsolineResponseDistance"
+              },
+              {
+                "type": "null"
               }
             ],
             "title": "Isoline"
           }
         },
         "type": "object",
-        "required": [
-          "isoline"
-        ],
         "title": "IsochroneResponse",
         "examples": [
           {
