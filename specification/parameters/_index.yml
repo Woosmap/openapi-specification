@@ -30,5 +30,7 @@ search_bounds:
   $ref: "./search/bounds.yml"
 geolocation_limit:
   $ref: "./geolocation/limit.yml"
+geolocation_language:
+  $ref: "./geolocation/language.yml"
 geolocation_ip_address:
   $ref: "./geolocation/ip_address.yml"
