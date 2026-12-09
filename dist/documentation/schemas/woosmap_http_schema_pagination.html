@@ -14,6 +14,20 @@
   <tbody>
     <tr>
       <td align="left">
+        <h4 id="Pagination-hasNext" class="add-link schema-object-property-key">
+          <code>hasNext</code>
+        </h4>
+      </td>
+      <td><strong>required</strong></td>
+      <td>boolean</td>
+      <td>
+        <div class="nonref-property-description">
+          <p>whether a next page of assets is available</p>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td align="left">
         <h4 id="Pagination-page" class="add-link schema-object-property-key">
           <code>page</code>
         </h4>
@@ -28,7 +42,7 @@
       <td align="left">
         <h4
           id="Pagination-pageCount"
-          class="add-link schema-object-property-key"
+          class="add-link schema-object-property-key deprecated-item hide-from-toc"
         >
           <code>pageCount</code>
         </h4>
@@ -36,8 +50,14 @@
       <td><strong>required</strong></td>
       <td>integer</td>
       <td>
+        <aside class="deprecated"><code>pageCount</code> is deprecated.</aside>
         <div class="nonref-property-description">
-          <p>the number of available pages</p>
+          <p>
+            Deprecated, use <code>hasNext</code> instead. The number of
+            available pages. When the request is <code>enhanced</code>, this is
+            not a total: it is <code>page + 1</code> if more assets are
+            available, otherwise <code>page</code>.
+          </p>
         </div>
       </td>
     </tr>

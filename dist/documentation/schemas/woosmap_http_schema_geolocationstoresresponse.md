@@ -188,7 +188,8 @@ JSON-formatted response defining a location, radius, and stores if accuracy of g
     ],
     "pagination": {
       "page": 1,
-      "pageCount": 2
+      "pageCount": 2,
+      "hasNext": true
     }
   }
 }</pre>

@@ -8,6 +8,10 @@
 
   Restricts the results to the Assets inside a bounding box, as `west,south,east,north` in decimal degrees. Takes precedence over `lat`/`lng` and `polyline`.
 
+- <h3 class="parameter-name" id="enhanced">enhanced</h3>
+
+  Skips counting all matching assets, which makes paginated searches faster. When `true`, `pagination.pageCount` is no longer a total (see `hasNext`), and requesting a page past the last one returns an empty feature collection instead of an error.
+
 - <h3 class="parameter-name" id="lat">lat</h3>
 
   Latitude bias for the results. Must be passed with `lng`.

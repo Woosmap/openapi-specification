@@ -188,7 +188,8 @@ Assets Collection Response as a GeoJSon FeatureCollection with Asset properties
   ],
   "pagination": {
     "page": 1,
-    "pageCount": 1
+    "pageCount": 1,
+    "hasNext": false
   }
 }</pre>
 

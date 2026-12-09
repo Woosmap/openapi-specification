@@ -1,0 +1,19 @@
+name: language
+description: >
+  Language used for the `country_name`, `continent`, `city`, and `region_state`
+  response fields. Each field falls back to English when its requested
+  translation is unavailable.
+in: query
+schema:
+  type: string
+  enum:
+    - de
+    - en
+    - es
+    - fr
+    - ja
+    - pt-BR
+    - ru
+    - zh-CN
+  default: en
+example: fr

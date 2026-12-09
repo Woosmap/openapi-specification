@@ -11,6 +11,7 @@ security:
   - PrivateApiKeyHeaderAuth: []
 parameters:
   - $ref: "../../parameters/geolocation/ip_address.yml"
+  - $ref: "../../parameters/geolocation/language.yml"
   - $ref: "../../parameters/geolocation/limit.yml"
   - $ref: "../../parameters/search/query.yml"
 responses:
@@ -62,4 +63,3 @@ x-codeSamples:
   - $ref:  "../../snippets/woosmap_http_geolocation_stores/woosmap_http_geolocation_stores.curl.yml"
   - $ref:  "../../snippets/woosmap_http_geolocation_stores/woosmap_http_geolocation_stores.javascript.yml"
   - $ref:  "../../snippets/woosmap_http_geolocation_stores/woosmap_http_geolocation_stores.python.yml"
-

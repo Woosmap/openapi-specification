@@ -11,6 +11,15 @@
     </p>
   </li>
   <li>
+    <h3 class="parameter-name" id="enhanced">enhanced</h3>
+    <p>
+      Skips counting all matching assets, which makes paginated searches faster.
+      When <code>true</code>, <code>pagination.pageCount</code> is no longer a
+      total (see <code>hasNext</code>), and requesting a page past the last one
+      returns an empty feature collection instead of an error.
+    </p>
+  </li>
+  <li>
     <h3 class="parameter-name" id="lat">lat</h3>
     <p>Latitude bias for the results. Must be passed with <code>lng</code>.</p>
   </li>

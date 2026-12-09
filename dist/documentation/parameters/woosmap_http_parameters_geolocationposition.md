@@ -8,6 +8,10 @@
 
   The ip\_address you want to geolocate. For **server call with private\_key** only. Without this parameter, the API will geolocate the IP Address attached to the raw TCP request.
 
+- <h3 class="parameter-name" id="language">language</h3>
+
+  Language used for the `country_name`, `continent`, `city`, and `region_state` response fields. Each field falls back to English when its requested translation is unavailable.
+
 
 <p style="text-align: right; font-size: smaller;">Generated from the <a data-label="openapi-github" href="https://github.com/woosmap/openapi-specification" title="Woosmap OpenAPI Specification" class="external">OpenAPI specification</a>.
 <a data-label="openapi-github-woosmap-http-parameters-geolocationposition" data-action="edit" style="margin-left: 5px;" href="https://github.com/woosmap/openapi-specification/tree/main/specification/parameters" title="Edit on GitHub">✎ Edit</a>

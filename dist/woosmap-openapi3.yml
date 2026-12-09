@@ -70,6 +70,7 @@ paths:
         - PrivateApiKeyHeaderAuth: []
       parameters:
         - $ref: '#/components/parameters/ip_address'
+        - $ref: '#/components/parameters/language'
       responses:
         '200':
           description: Geolocation successfully retrieved
@@ -179,6 +180,7 @@ paths:
         - PrivateApiKeyHeaderAuth: []
       parameters:
         - $ref: '#/components/parameters/ip_address'
+        - $ref: '#/components/parameters/language'
         - $ref: '#/components/parameters/limit'
         - $ref: '#/components/parameters/query'
       responses:
@@ -2260,7 +2262,7 @@ paths:
         - PrivateApiKeyHeaderAuth: []
       parameters:
         - $ref: '#/components/parameters/query'
-        - $ref: '#/components/parameters/language'
+        - $ref: '#/components/parameters/language-2'
         - $ref: '#/components/parameters/limit-2'
       responses:
         '200':
@@ -3229,6 +3231,24 @@ components:
       schema:
         type: string
         example: 75.134.29.90
+    language:
+      name: language
+      description: |
+        Language used for the `country_name`, `continent`, `city`, and `region_state` response fields. Each field falls back to English when its requested translation is unavailable.
+      in: query
+      schema:
+        type: string
+        enum:
+          - de
+          - en
+          - es
+          - fr
+          - ja
+          - pt-BR
+          - ru
+          - zh-CN
+        default: en
+      example: fr
     limit:
       name: limit
       description: |
@@ -3375,7 +3395,7 @@ components:
         example: true
       description: |
         Skips counting all matching assets, which makes paginated searches faster. When `true`, `pagination.pageCount` is no longer a total (see `hasNext`), and requesting a page past the last one returns an empty feature collection instead of an error.
-    language:
+    language-2:
       name: language
       description: |
         The language code, using ISO 639-2 Alpha-2 country codes, indicating in which language the `localized` name  property should be searched , if present, or else the default `name` property.

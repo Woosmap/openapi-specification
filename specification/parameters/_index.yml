@@ -4,16 +4,22 @@ zones_offset:
   $ref: "./zones/offset.yml"
 zones_limit:
   $ref: "./zones/limit.yml"
+geolocation_limit:
+  $ref: "./geolocation/limit.yml"
+geolocation_language:
+  $ref: "./geolocation/language.yml"
+geolocation_ip_address:
+  $ref: "./geolocation/ip_address.yml"
 search_zone:
   $ref: "./search/zone.yml"
-search_enhanced:
-  $ref: "./search/enhanced.yml"
 search_stores_by_page:
   $ref: "./search/stores_by_page.yml"
 search_radius:
   $ref: "./search/radius.yml"
 search_query:
   $ref: "./search/query.yml"
+search_polyline:
+  $ref: "./search/polyline.yml"
 search_page:
   $ref: "./search/page.yml"
 search_lng:
@@ -24,11 +30,7 @@ search_lat:
   $ref: "./search/lat.yml"
 search_language:
   $ref: "./search/language.yml"
-search_polyline:
-  $ref: "./search/polyline.yml"
+search_enhanced:
+  $ref: "./search/enhanced.yml"
 search_bounds:
   $ref: "./search/bounds.yml"
-geolocation_limit:
-  $ref: "./geolocation/limit.yml"
-geolocation_ip_address:
-  $ref: "./geolocation/ip_address.yml"
