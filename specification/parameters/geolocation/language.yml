@@ -1,0 +1,11 @@
+name: language
+description: >
+  The language used for `country_name`, `continent`, `city`, and `region_state`.
+  Supported values are `de`, `en`, `es`, `fr`, `ja`, `pt-BR`, `ru`, and `zh-CN`.
+  Each field falls back to English when its requested translation is unavailable.
+in: query
+schema:
+  type: string
+  enum: [de, en, es, fr, ja, pt-BR, ru, zh-CN]
+  default: en
+  example: fr
