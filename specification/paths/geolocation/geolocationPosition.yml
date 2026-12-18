@@ -11,6 +11,7 @@ security:
   - PrivateApiKeyHeaderAuth: []
 parameters:
   - $ref: "../../parameters/geolocation/ip_address.yml"
+  - $ref: "../../parameters/geolocation/language.yml"
 responses:
   "200":
     description: Geolocation successfully retrieved
@@ -60,4 +61,3 @@ x-codeSamples:
   - $ref:  "../../snippets/woosmap_http_geolocation_position/woosmap_http_geolocation_position.curl.yml"
   - $ref:  "../../snippets/woosmap_http_geolocation_position/woosmap_http_geolocation_position.javascript.yml"
   - $ref:  "../../snippets/woosmap_http_geolocation_position/woosmap_http_geolocation_position.python.yml"
-
